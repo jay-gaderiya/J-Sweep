@@ -2,6 +2,8 @@
 
 A lightweight (~60 KB) Windows cache and temporary file cleaner built using native PowerShell and WPF. No installers, no background services, and no third-party dependencies.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8ca48621-68ff-43df-9642-46c2f78d2195" />
+
 ## What It Cleans
 
 J-Sweep scans your drive first and lets you choose exactly what to remove:
